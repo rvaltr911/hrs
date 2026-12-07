@@ -15,16 +15,16 @@
     }
 
     .spinner {
-        width: 60px;
-        height: 60px;
-        border: 6px solid #ddd;
+        width: 30px;
+        height: 30px;
+        border: 3px solid #ddd;
         border-top-color: #3498db;
         border-radius: 50%;
-        animation: spin 0.05s linear infinite;
+        animation: spin 1s linear infinite;
     }
 
     @keyframes spin {
-        to { transform: rotate(360deg); }
+        to { transform: rotate(90deg); }
     }
 </style>
 
@@ -32,7 +32,7 @@
     // Redirect after 2 seconds
     setTimeout(function() {
         window.location.href = "step2.html";
-    }, 2000);
+    }, 200);
 </script>
 </head>
 
